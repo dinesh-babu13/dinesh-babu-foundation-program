@@ -1,37 +1,24 @@
 package com.entity;
 
 public class Review {
-    private long id;
-    private double rating;
+    private  int id;
     private String reviewText;
-    private Learner learner;
-    private Course course;
+    private Product product;
 
-    public Review() {
-    }
+    public Review(){}
 
-    public Review(long id, double rating, String reviewText, Learner learner, Course course) {
+    public Review(int id, String reviewText, Product product) {
         this.id = id;
-        this.rating = rating;
         this.reviewText = reviewText;
-        this.learner = learner;
-        this.course = course;
+        this.product = product;
     }
 
-    public long getId() {
+    public int getId() {
         return id;
     }
 
-    public void setId(long id) {
+    public void setId(int id) {
         this.id = id;
-    }
-
-    public double getRating() {
-        return rating;
-    }
-
-    public void setRating(double rating) {
-        this.rating = rating;
     }
 
     public String getReviewText() {
@@ -42,30 +29,20 @@ public class Review {
         this.reviewText = reviewText;
     }
 
-    public Learner getLearner() {
-        return learner;
+    public Product getProduct() {
+        return product;
     }
 
-    public void setLearner(Learner learner) {
-        this.learner = learner;
-    }
-
-    public Course getCourse() {
-        return course;
-    }
-
-    public void setCourse(Course course) {
-        this.course = course;
+    public void setProduct(Product product) {
+        this.product = product;
     }
 
     @Override
     public String toString() {
         return "Review{" +
                 "id=" + id +
-                ", rating=" + rating +
                 ", reviewText='" + reviewText + '\'' +
-                ", learner=" + learner +
-                ", course=" + course +
+                ", product=" + product +
                 '}';
     }
 }
